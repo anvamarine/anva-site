@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { createServer, defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -70,6 +70,11 @@ const staticRoutes = [
   "spares/fiva-valves-man-b-w-me",
 ];
 
+// Puts each page's real content into its HTML file at build time, so search
+// engines read the text without running JavaScript. The browser app then
+// replaces this content on load, exactly as before.
+const EMPTY_ROOT = '<div id="root"></div>';
+
 function staticRouteEntries(): Plugin {
   return {
     name: "anva-static-route-entries",
@@ -77,18 +82,43 @@ function staticRouteEntries(): Plugin {
     async closeBundle() {
       const output = path.resolve(import.meta.dirname, "dist/public");
       const html = await readFile(path.join(output, "index.html"), "utf8");
-      for (const route of staticRoutes) {
-        const routeDir = path.join(output, route);
-        const routeHtml = routeAliases[route]
-          ? createAliasRedirectHtml(routeAliases[route])
-          : createRouteHtml(html, route);
-        await mkdir(routeDir, { recursive: true });
-        await writeFile(path.join(routeDir, "index.html"), routeHtml);
-        // Render's clean-URL resolver may prefer /route.html over /route/index.html.
-        // /contact.html is intentionally a legacy redirect in client/public.
-        if (route !== "contact") {
-          await writeFile(path.join(output, `${route}.html`), routeHtml);
+      const server = await createServer({
+        configFile: path.resolve(import.meta.dirname, "vite.config.ts"),
+        appType: "custom",
+        logLevel: "error",
+        server: { middlewareMode: true, hmr: false },
+      });
+      try {
+        const { renderPage } = (await server.ssrLoadModule(
+          "/src/entry-server.tsx",
+        )) as { renderPage: (path: string) => string };
+
+        // The homepage uses the built index.html metadata as-is.
+        const prerender = (pageHtml: string, pagePath: string) => {
+          if (!pageHtml.includes(EMPTY_ROOT)) {
+            throw new Error(`Missing #root placeholder for ${pagePath}`);
+          }
+          const body = renderPage(pagePath);
+          return pageHtml.replace(EMPTY_ROOT, () => `<div id="root">${body}</div>`);
+        };
+
+        await writeFile(path.join(output, "index.html"), prerender(html, "/"));
+
+        for (const route of staticRoutes) {
+          const routeDir = path.join(output, route);
+          const routeHtml = routeAliases[route]
+            ? createAliasRedirectHtml(routeAliases[route])
+            : prerender(createRouteHtml(html, route), `/${route}`);
+          await mkdir(routeDir, { recursive: true });
+          await writeFile(path.join(routeDir, "index.html"), routeHtml);
+          // Render's clean-URL resolver may prefer /route.html over /route/index.html.
+          // /contact.html is intentionally a legacy redirect in client/public.
+          if (route !== "contact") {
+            await writeFile(path.join(output, `${route}.html`), routeHtml);
+          }
         }
+      } finally {
+        await server.close();
       }
     },
   };
