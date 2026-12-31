@@ -41,11 +41,11 @@ function RidingSquads() {
         <Container>
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-signal-500 sm:text-sm">Services</p>
           <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-            Marine Riding Squads & Onboard Repair Support
+            Marine Riding Squads & Riding Teams for Onboard Repairs
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
-            Practical riding squad support for vessel teams that need immediate manpower response, repair attendance,
-            or pre-drydock onboard work completion.
+            Practical riding squad and riding team support for vessel teams that need immediate manpower response,
+            repair attendance, or pre-drydock onboard work completion.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a className={primaryButtonClass} href="/contact">Send Riding Squad Enquiry</a>

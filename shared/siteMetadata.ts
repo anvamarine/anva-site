@@ -25,8 +25,20 @@ export const routeMetadata: Record<string, { title: string; description: string 
     description: "Explore ANVA Marine drydocking, ship repair, riding squads, marine project management, technical and procurement consultancy services.",
   },
   "services/riding-squads": {
-    title: "Marine Riding Squads and Onboard Repairs | ANVA Marine",
-    description: "Marine riding squads and onboard repair team support for vessel attendance, voyage repairs, planned maintenance and pre-drydocking work.",
+    title: "Riding Squads and Riding Teams for Ships | ANVA Marine",
+    description: "Marine riding squads and riding teams for onboard repairs, voyage attendance and pre-drydock work. Practical technical support for ships in Dubai.",
+  },
+  "services/drydocking-supervision": {
+    title: "Drydocking Supervision in Dubai | ANVA Marine",
+    description: "Drydocking supervision and owner's technical representation for ships in Dubai. Pre-dock planning, scope review, yard coordination and return to service.",
+  },
+  "spares/hydraulics-rexroth-hydac": {
+    title: "Rexroth Pump, Motor & Valve Spares | ANVA Marine",
+    description: "Bosch Rexroth pumps, motors and valves and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will source it.",
+  },
+  "spares/fiva-valves-man-b-w-me": {
+    title: "FIVA Valves for MAN B&W ME Engines | ANVA Marine",
+    description: "FIVA valve sourcing for MAN B&W ME, ME-C and ME-B main engines. Send your engine type, cylinder number and part number and we will source the valve.",
   },
   "products-brands": {
     title: "Marine Equipment, Products and Brands | ANVA Marine",

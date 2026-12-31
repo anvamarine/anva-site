@@ -9,11 +9,14 @@ const pages = [
   ["about", "About ANVA Marine | Marine Support Company Dubai"],
   ["contact", "Contact ANVA Marine | Request a Marine Service or Spares Quote"],
   ["services", "Marine Services, Drydocking and Ship Repair | ANVA Marine"],
-  ["services/riding-squads", "Marine Riding Squads and Onboard Repairs | ANVA Marine"],
+  ["services/riding-squads", "Riding Squads and Riding Teams for Ships | ANVA Marine"],
+  ["services/drydocking-supervision", "Drydocking Supervision in Dubai | ANVA Marine"],
   ["products-brands", "Marine Equipment, Products and Brands | ANVA Marine"],
   ["green-shipping-solutions", "Green Shipping and Vessel Efficiency Solutions | ANVA Marine"],
   ["spares/engine-room-machinery", "Engine Room and Machinery Spares | ANVA Marine"],
   ["spares/hard-to-source-oem", "Hard-to-Source Marine OEM Spares | ANVA Marine"],
+  ["spares/hydraulics-rexroth-hydac", "Rexroth Pump, Motor & Valve Spares | ANVA Marine"],
+  ["spares/fiva-valves-man-b-w-me", "FIVA Valves for MAN B&W ME Engines | ANVA Marine"],
 ];
 const aliases = {
   products: "products-brands",
@@ -24,7 +27,8 @@ const aliases = {
 for (const [path, title] of pages) {
   const html = await readFile(join(outDir, path, "index.html"), "utf8");
   const canonical = `${site}/${path}`;
-  assert.ok(html.includes(`<title>${title}</title>`), `Missing unique title: ${path || "/"}`);
+  const escapedTitle = title.replace(/&/g, "&amp;");
+  assert.ok(html.includes(`<title>${escapedTitle}</title>`) || html.includes(`<title>${title}</title>`), `Missing unique title: ${path || "/"}`);
   assert.ok(html.includes(`<link rel="canonical" href="${canonical}"`), `Missing canonical: ${path || "/"}`);
   assert.ok(html.includes(`<meta property="og:url" content="${canonical}"`), `Missing Open Graph URL: ${path || "/"}`);
   assert.match(html, /<meta name="description" content="[^"]{30,}"/, `Missing description: ${path || "/"}`);

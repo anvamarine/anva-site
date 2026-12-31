@@ -7,6 +7,9 @@ import Contact from "./pages/Contact";
 import GreenShippingSolutions from "./pages/GreenShippingSolutions";
 import HardToSourceMarineOemSpares from "./pages/HardToSourceMarineOemSpares";
 import Home from "./pages/Home";
+import DrydockingSupervision from "./pages/DrydockingSupervision";
+import FIVAValves from "./pages/FIVAValves";
+import HydraulicsRexrothHydac from "./pages/HydraulicsRexrothHydac";
 import MarineEngineRoomMachinerySpares from "./pages/MarineEngineRoomMachinerySpares";
 import RidingSquads from "./pages/RidingSquads";
 import Services from "./pages/Services";
@@ -26,6 +29,11 @@ function App() {
       <Route path="/services/riding-squads">
         <Layout>
           <RidingSquads />
+        </Layout>
+      </Route>
+      <Route path="/services/drydocking-supervision">
+        <Layout>
+          <DrydockingSupervision />
         </Layout>
       </Route>
       <Route path="/services">
@@ -51,6 +59,16 @@ function App() {
       <Route path="/spares/hard-to-source-oem">
         <Layout>
           <HardToSourceMarineOemSpares />
+        </Layout>
+      </Route>
+      <Route path="/spares/fiva-valves-man-b-w-me">
+        <Layout>
+          <FIVAValves />
+        </Layout>
+      </Route>
+      <Route path="/spares/hydraulics-rexroth-hydac">
+        <Layout>
+          <HydraulicsRexrothHydac />
         </Layout>
       </Route>
       <Route path="/contact">

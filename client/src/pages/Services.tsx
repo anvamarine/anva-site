@@ -36,6 +36,17 @@ const coreServices = [
     ],
   },
   {
+    id: "drydocking-supervision",
+    title: "Drydocking Supervision",
+    href: "/services/drydocking-supervision",
+    cta: "View drydocking supervision",
+    points: [
+      "Pre-dock planning and scope review",
+      "Owner's technical representation during the dock period",
+      "Repair progress follow-up and return-to-service support",
+    ],
+  },
+  {
     id: "marine-riding-squads",
     title: "Marine Riding Squads & Onboard Repair Teams",
     href: "/services/riding-squads",

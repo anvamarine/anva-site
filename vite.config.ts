@@ -65,6 +65,9 @@ const staticRoutes = [
   "green-shipping-solutions",
   "spares/engine-room-machinery",
   "spares/hard-to-source-oem",
+  "services/drydocking-supervision",
+  "spares/hydraulics-rexroth-hydac",
+  "spares/fiva-valves-man-b-w-me",
 ];
 
 function staticRouteEntries(): Plugin {

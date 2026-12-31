@@ -31,7 +31,8 @@ const navGroups: NavGroup[] = [
     items: [
       { href: "/services", label: "Services overview" },
       { href: "/services#drydocking-ship-repair-support", label: "Drydocking & Ship Repair Support" },
-      { href: "/services/riding-squads", label: "Marine Riding Squads & Onboard Repair Teams" },
+      { href: "/services/riding-squads", label: "Marine Riding Squads & Riding Teams" },
+      { href: "/services/drydocking-supervision", label: "Drydocking Supervision" },
       { href: "/services#marine-project-management", label: "Marine Project Management" },
       { href: "/services#marine-technical-consultancy", label: "Marine Technical Consultancy" },
       { href: "/services#commercial-procurement-consultancy", label: "Commercial & Procurement Consultancy" },
@@ -47,6 +48,7 @@ const navGroups: NavGroup[] = [
       { href: "/products/welding-cables/", label: "Marine & Industrial Welding Cables" },
       { href: "/spares/engine-room-machinery", label: "Engine Room & Machinery Spares" },
       { href: "/spares/hard-to-source-oem", label: "Hard-to-Source OEM Spares" },
+      { href: "/spares/fiva-valves-man-b-w-me", label: "FIVA Valves for MAN B&W ME Engines" },
       { href: "/products-brands#engine-diagnostics", label: "MARIDIS Engine Diagnostics" },
       { href: "/products-brands#cargo-gauging", label: "Loadmaster / Levelmaster Gauging" },
       { href: "/products-brands#hydraulics", label: "Bosch Rexroth / HYDAC Hydraulics" },

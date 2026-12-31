@@ -127,6 +127,24 @@ services:
         source: /contact.html
         destination: /contact
       - type: rewrite
+        source: /services/drydocking-supervision
+        destination: /services/drydocking-supervision/index.html
+      - type: rewrite
+        source: /services/drydocking-supervision/
+        destination: /services/drydocking-supervision/index.html
+      - type: rewrite
+        source: /spares/hydraulics-rexroth-hydac
+        destination: /spares/hydraulics-rexroth-hydac/index.html
+      - type: rewrite
+        source: /spares/hydraulics-rexroth-hydac/
+        destination: /spares/hydraulics-rexroth-hydac/index.html
+      - type: rewrite
+        source: /spares/fiva-valves-man-b-w-me
+        destination: /spares/fiva-valves-man-b-w-me/index.html
+      - type: rewrite
+        source: /spares/fiva-valves-man-b-w-me/
+        destination: /spares/fiva-valves-man-b-w-me/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
 
