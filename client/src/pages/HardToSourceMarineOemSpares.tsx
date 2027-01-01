@@ -12,7 +12,7 @@ function HardToSourceMarineOemSpares() {
             Hard-to-Source Marine OEM Spares
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
-            For urgent, uncommon, obsolete, or difficult-to-find marine parts, ANVA supports practical sourcing follow-up
+            For urgent, uncommon, obsolete, or difficult-to-find marine parts, ANVA supports practical supply follow-up
             with technical-commercial handling to reduce vessel delay.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -24,7 +24,7 @@ function HardToSourceMarineOemSpares() {
 
       <Section className="bg-marine-800-50">
         <Container>
-          <h2 className="font-display text-3xl font-bold text-white">Common sourcing situations</h2>
+          <h2 className="font-display text-3xl font-bold text-white">Common supply situations</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {[
               {
@@ -40,8 +40,8 @@ function HardToSourceMarineOemSpares() {
                 text: "Requirements linked to near-term ETA, attendance windows, or imminent operational deadlines.",
               },
               {
-                title: "Low local stock or long lead time",
-                text: "Limited regional availability requiring wider sourcing coordination and delivery planning.",
+                title: "Limited local supply or long lead time",
+                text: "Limited regional availability requiring wider supply coordination and delivery planning.",
               },
               {
                 title: "Old references needing current match",
@@ -60,7 +60,7 @@ function HardToSourceMarineOemSpares() {
       <Section className="bg-marine-900">
         <Container>
           <SurfaceCard>
-            <h2 className="text-2xl font-semibold text-white">How ANVA supports difficult sourcing</h2>
+            <h2 className="text-2xl font-semibold text-white">How ANVA supports difficult supply cases</h2>
             <ul className="mt-4 grid gap-3 text-gray-300 md:grid-cols-2">
               {[
                 "Review of all available reference data before routing",
@@ -109,7 +109,7 @@ function HardToSourceMarineOemSpares() {
         <Container>
           <div className="mx-auto max-w-4xl rounded-2xl border border-white/10 bg-marine-800/70 p-8 text-center sm:p-10">
             <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">Have a difficult spare enquiry?</h2>
-            <p className="mt-4 text-lg text-gray-300">Share maker, model, serial/part details, vessel, and timeline for targeted sourcing support.</p>
+            <p className="mt-4 text-lg text-gray-300">Share maker, model, serial/part details, vessel, and timeline for targeted supply support.</p>
             <a className={`${primaryButtonClass} mt-7`} href="/contact">Send difficult spare enquiry</a>
           </div>
         </Container>

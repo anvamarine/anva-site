@@ -34,15 +34,15 @@ export const routeMetadata: Record<string, { title: string; description: string 
   },
   "spares/hydraulics-rexroth-hydac": {
     title: "Rexroth Pump, Motor & Valve Spares | ANVA Marine",
-    description: "Bosch Rexroth pumps, motors and valves and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will source it.",
+    description: "Bosch Rexroth pumps, motors and valves and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will supply it.",
   },
   "spares/fiva-valves-man-b-w-me": {
     title: "FIVA Valves for MAN B&W ME Engines | ANVA Marine",
-    description: "FIVA valve sourcing for MAN B&W ME, ME-C and ME-B main engines. Send your engine type, cylinder number and part number and we will source the valve.",
+    description: "FIVA valve supply for MAN B&W ME, ME-C and ME-B main engines. Send your engine type, cylinder number and part number and we will supply the valve.",
   },
   "products-brands": {
     title: "Marine Equipment, Products and Brands | ANVA Marine",
-    description: "Browse ANVA Marine equipment and specialist sourcing areas, including monitoring systems, hydraulics, cargo gauging and marine spares.",
+    description: "Browse ANVA Marine equipment and specialist supply areas, including monitoring systems, hydraulics, cargo gauging and marine spares.",
   },
   "green-shipping-solutions": {
     title: "Green Shipping and Vessel Efficiency Solutions | ANVA Marine",
@@ -50,11 +50,11 @@ export const routeMetadata: Record<string, { title: string; description: string 
   },
   "spares/engine-room-machinery": {
     title: "Engine Room and Machinery Spares | ANVA Marine",
-    description: "Marine engine room and machinery spares sourcing for ships, including manufacturer references, part identification and urgent requirements.",
+    description: "Marine engine room and machinery spares supply for ships, including manufacturer references, part identification and urgent requirements.",
   },
   "spares/hard-to-source-oem": {
     title: "Hard-to-Source Marine OEM Spares | ANVA Marine",
-    description: "ANVA Marine helps source obsolete, rare and urgent OEM vessel spares using maker, model, serial and part details.",
+    description: "ANVA Marine helps supply obsolete, rare and urgent OEM vessel spares using maker, model, serial and part details.",
   },
 };
 

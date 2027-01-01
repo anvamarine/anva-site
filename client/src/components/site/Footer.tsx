@@ -2,7 +2,7 @@ import { Container, primaryButtonClass } from "./SitePrimitives";
 
 const quickLinks = [
   { href: "/services", label: "Services" },
-  { href: "/marine-capabilities/", label: "Marine Capabilities" },
+  { href: "/services", label: "Marine Services" },
   { href: "/products-brands", label: "Products / Brands" },
   { href: "/products/bildal-airfield-lighting/", label: "BILDAL Transformers" },
   { href: "/products/power-rectifiers-semiconductors/", label: "Rectifier Components" },

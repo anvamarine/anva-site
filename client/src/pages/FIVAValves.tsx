@@ -28,8 +28,8 @@ function FIVAValves() {
             FIVA Valves for MAN B&W ME Engines
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
-            FIVA (Fuel Injection, Valve Actuation) valve sourcing for MAN B&W ME-type main engines. Send your engine
-            details and part number and we will source the FIVA valve for your vessel in Dubai.
+            FIVA (Fuel Injection, Valve Actuation) valve supply for MAN B&W ME-type main engines. Send your engine
+            details and part number and we will supply the FIVA valve for your vessel in Dubai.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a className={primaryButtonClass} href="/contact">Request a FIVA Valve Quote</a>
@@ -62,7 +62,7 @@ function FIVAValves() {
             </p>
           </SurfaceCard>
           <SurfaceCard>
-            <h2 className="text-2xl font-semibold text-white">Engines we source FIVA valves for</h2>
+            <h2 className="text-2xl font-semibold text-white">Engines we supply FIVA valves for</h2>
             <ul className="mt-4 grid gap-3 text-gray-300">
               {engineTypes.map((item) => (
                 <li key={item} className="flex gap-2"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-signal-500" />{item}</li>

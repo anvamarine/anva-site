@@ -3,7 +3,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Container, Section, SurfaceCard, primaryButtonClass, secondaryButtonClass } from "../components/site/SitePrimitives";
 
 const categoryGateway = [
-  { title: "BILDAL AGL Transformers & Connectors", href: "/products/bildal-airfield-lighting/", text: "Stocked airfield series isolation transformer lines, L-823 connector kits and leads for UAE aviation projects." },
+  { title: "BILDAL AGL Transformers & Connectors", href: "/products/bildal-airfield-lighting/", text: "Supplied airfield series isolation transformer lines, L-823 connector kits and leads for UAE aviation projects." },
   { title: "Industrial Rectifier Components", href: "/products/power-rectifiers-semiconductors/", text: "Power diodes, SCR thyristors, bridge rectifiers, generator and welding modules with technical part references." },
   { title: "Marine & Industrial Welding Cables", href: "/products/welding-cables/", text: "Flexible welding cables in 35–95 mm² enquiry sizes for shipyards, workshops and construction." },
   {
@@ -14,7 +14,7 @@ const categoryGateway = [
   {
     title: "Hard-to-Source Marine OEM Spares",
     href: "/spares/hard-to-source-oem",
-    text: "For obsolete, unclear, or urgent OEM references that need focused sourcing and technical-commercial follow-up.",
+    text: "For obsolete, unclear, or urgent OEM references that need focused supply and technical-commercial follow-up.",
   },
   {
     title: "Green Shipping Solutions",
@@ -122,7 +122,7 @@ function Brands() {
             <ul className="mt-4 grid gap-3 text-gray-300 md:grid-cols-2">
               {[
                 "Maker, model, serial, and part number review",
-                "Sourcing coordination across OEM, genuine, and suitable equivalent routes where appropriate",
+                "Supply coordination across OEM, genuine, and suitable equivalent routes where appropriate",
                 "Support for difficult, obsolete, and urgent vessel requirements",
                 "Technical-commercial fit, documentation, and follow-up before supply confirmation",
                 "Internal routing to hard-to-source OEM support when references are incomplete",
@@ -163,7 +163,7 @@ function Brands() {
           <SurfaceCard className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
               <h2 className="font-display text-3xl font-bold text-white">Need RFQ support across brands and spares?</h2>
-              <p className="mt-3 max-w-3xl text-gray-300">Send maker, model, serial/part number, vessel name, and required timeline for focused sourcing follow-up.</p>
+              <p className="mt-3 max-w-3xl text-gray-300">Send maker, model, serial/part number, vessel name, and required timeline for focused supply follow-up.</p>
             </div>
             <a className={primaryButtonClass} href="/contact">Send RFQ / Enquiry</a>
           </SurfaceCard>

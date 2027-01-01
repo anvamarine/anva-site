@@ -70,7 +70,7 @@ function Home() {
           <div>
             <SectionHeading
               title="Who we are. What we do."
-              description="ANVA Marine is a marine-commercial support company focused on technical and commercial execution. We help clients complete repair, retrofit, and sourcing requirements with practical planning and responsive follow-up."
+              description="ANVA Marine is a marine-commercial support company focused on technical and commercial execution. We help clients complete repair, retrofit, and supply requirements with practical planning and responsive follow-up."
             />
           </div>
           <div className={`${mutedPanelClass} shadow-[0_10px_26px_rgba(8,14,27,0.25)]`}>
@@ -103,8 +103,8 @@ function Home() {
           <SurfaceCard className="flex flex-col">
             <SectionHeading
               eyebrow="Products & specialist supply"
-              title="Products, brands & specialist sourcing"
-              description="ANVA supports procurement and sourcing for marine systems, machinery, and spare parts across common and hard-to-source requirements."
+              title="Products, brands & specialist supply"
+              description="ANVA supports procurement and supply for marine systems, machinery, and spare parts across common and hard-to-source requirements."
             />
             <div className="mt-7 flex flex-wrap gap-3 pt-1">
               <a className={primaryButtonClass} href="/products-brands">View Products / Brands</a>

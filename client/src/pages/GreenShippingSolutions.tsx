@@ -52,7 +52,7 @@ function GreenShippingSolutions() {
             <ul className="mt-4 grid gap-3 text-gray-300 md:grid-cols-2">
               {[
                 "Technical-commercial coordination",
-                "Product and project sourcing support",
+                "Product and project supply support",
                 "Retrofit support planning",
                 "Practical assistance for owners, managers, and technical teams",
               ].map((item) => (

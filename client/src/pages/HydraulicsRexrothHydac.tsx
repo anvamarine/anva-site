@@ -5,11 +5,11 @@ import { Container, Section, SurfaceCard, primaryButtonClass, secondaryButtonCla
 const familyGroups = [
   {
     title: "Rexroth pumps",
-    text: "Variable axial piston pumps, including the A10VSO, A4VSO and A10VO series, sourced on request for marine hydraulic systems.",
+    text: "Variable axial piston pumps, including the A10VSO, A4VSO and A10VO series, supplied on request for marine hydraulic systems.",
   },
   {
     title: "Rexroth motors",
-    text: "Axial piston motors, including the A2FM and A6VM series, sourced on request by type code or material number.",
+    text: "Axial piston motors, including the A2FM and A6VM series, supplied on request by type code or material number.",
   },
   {
     title: "Rexroth valves and kits",
@@ -17,7 +17,7 @@ const familyGroups = [
   },
   {
     title: "HYDAC filter elements",
-    text: "Replacement HYDAC filter elements sourced by part number, or by the model code of the filter you have now.",
+    text: "Replacement HYDAC filter elements supplied by part number, or by the model code of the filter you have now.",
   },
 ];
 
@@ -52,7 +52,7 @@ function HydraulicsRexrothHydac() {
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
             Bosch Rexroth pumps, motors and valves, and HYDAC filter elements for ships in Dubai. Send the type code
-            or part number and we will source it for you.
+            or part number and we will supply it for you.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a className={primaryButtonClass} href="/contact">Send Hydraulic Spares Enquiry</a>
@@ -63,7 +63,7 @@ function HydraulicsRexrothHydac() {
 
       <Section className="bg-marine-800-50">
         <Container>
-          <h2 className="font-display text-3xl font-bold text-white">Rexroth and HYDAC items we source</h2>
+          <h2 className="font-display text-3xl font-bold text-white">Rexroth and HYDAC items we supply</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {familyGroups.map((item) => (
               <SurfaceCard key={item.title}>
@@ -104,7 +104,7 @@ function HydraulicsRexrothHydac() {
       <Section className="bg-marine-800-50">
         <Container>
           <div className="mx-auto max-w-4xl rounded-2xl border border-white/10 bg-marine-800/70 p-8 text-center sm:p-10">
-            <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">Need a hydraulic part sourced?</h2>
+            <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">Need a hydraulic part supplied?</h2>
             <p className="mt-4 text-lg text-gray-300">Send the type code or part number and we will come back with availability and price.</p>
             <a className={`${primaryButtonClass} mt-7`} href="/contact">Send Hydraulic Spares Enquiry</a>
           </div>

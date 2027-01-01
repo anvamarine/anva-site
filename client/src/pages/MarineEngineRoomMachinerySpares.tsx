@@ -52,7 +52,7 @@ function MarineEngineRoomMachinerySpares() {
             <h2 className="text-2xl font-semibold text-white">How ANVA can help</h2>
             <ul className="mt-4 grid gap-3 text-gray-300 md:grid-cols-2">
               {[
-                "Sourcing support based on complete part data",
+                "Supply support based on complete part data",
                 "Commercial response with practical lead-time handling",
                 "Urgent requirement follow-up where timing is critical",
                 "Technical-commercial coordination with vessel and procurement teams",

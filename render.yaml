@@ -72,12 +72,6 @@ services:
         source: /products/welding-cables/
         destination: /products/welding-cables/index.html
       - type: rewrite
-        source: /marine-capabilities
-        destination: /marine-capabilities/index.html
-      - type: rewrite
-        source: /marine-capabilities/
-        destination: /marine-capabilities/index.html
-      - type: rewrite
         source: /about
         destination: /about/index.html
       - type: rewrite
@@ -144,6 +138,13 @@ services:
       - type: rewrite
         source: /spares/fiva-valves-man-b-w-me/
         destination: /spares/fiva-valves-man-b-w-me/index.html
+      # Marine capabilities page now points to the services page.
+      - type: redirect
+        source: /marine-capabilities
+        destination: /services
+      - type: redirect
+        source: /marine-capabilities/
+        destination: /services
       - type: rewrite
         source: /*
         destination: /index.html

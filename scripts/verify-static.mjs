@@ -59,9 +59,9 @@ for (const id of [
 ]) {
   assert.ok(services.includes(`id: "${id}"`), `Missing Services anchor: ${id}`);
 }
-const capabilityPage = await readFile(join(outDir, "marine-capabilities", "index.html"), "utf8");
-assert.ok(capabilityPage.includes("<h1>Marine spares, drydocking support"), "Missing crawlable marine capabilities page");
-assert.ok(sitemap.includes("https://www.anva-group.com/marine-capabilities/"), "Marine capabilities not listed in sitemap");
+const capabilityRedirect = await readFile(join(outDir, "marine-capabilities", "index.html"), "utf8");
+assert.ok(capabilityRedirect.includes("url=/services"), "Marine capabilities page must redirect to /services");
+assert.ok(!sitemap.includes("marine-capabilities"), "Redirected marine capabilities page must not be in the sitemap");
 const productPages = [
   ["bildal-airfield-lighting", "BILDAL Airfield Lighting Isolation Transformers UAE"],
   ["power-rectifiers-semiconductors", "Power Diodes, SCR Thyristors & Rectifier Modules UAE"],
