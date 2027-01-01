@@ -49,7 +49,7 @@ function Home() {
               Supporting Vessels with Service, Supply &amp; Technical Expertise
             </p>
             <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-              Real marine understanding. Practical support.
+              Marine spares, drydocking and ship repair in Dubai.
             </h1>
             <p className="mt-6 max-w-[62ch] text-base leading-7 text-gray-200 sm:text-lg sm:leading-8">
               ANVA supports shipowners, managers, yards, and technical teams with ship repair support, riding squads,
