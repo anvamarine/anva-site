@@ -19,7 +19,7 @@ ANVA Marine supports shipowners, ship managers, shipyards, marine technical team
 Availability, authorized brands, pricing and attendance are subject to the specific quotation and agreed scope. Do not assume every product is in stock.
 
 ## Official pages
-- Marine capabilities overview: https://www.anva-group.com/marine-capabilities/
+- Marine services overview: https://www.anva-group.com/services
 - Services: https://www.anva-group.com/services
 - Riding squads: https://www.anva-group.com/services/riding-squads
 - Engine room spares: https://www.anva-group.com/spares/engine-room-machinery
