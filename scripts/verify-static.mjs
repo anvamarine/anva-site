@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { readFile, stat } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -59,8 +60,7 @@ for (const id of [
 ]) {
   assert.ok(services.includes(`id: "${id}"`), `Missing Services anchor: ${id}`);
 }
-const capabilityRedirect = await readFile(join(outDir, "marine-capabilities", "index.html"), "utf8");
-assert.ok(capabilityRedirect.includes("url=/services"), "Marine capabilities page must redirect to /services");
+assert.ok(!existsSync(join(outDir, "marine-capabilities", "index.html")), "Stub file must not exist; the Render redirect rule handles /marine-capabilities");
 assert.ok(!sitemap.includes("marine-capabilities"), "Redirected marine capabilities page must not be in the sitemap");
 const productPages = [
   ["bildal-airfield-lighting", "BILDAL Airfield Lighting Isolation Transformers UAE"],
@@ -122,7 +122,6 @@ const faviconFiles = [
   "products/bildal-airfield-lighting/index.html",
   "products/power-rectifiers-semiconductors/index.html",
   "products/welding-cables/index.html",
-  "marine-capabilities/index.html",
   "privacy/index.html",
   "sitemap/index.html",
   "products/index.html",
