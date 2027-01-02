@@ -3,7 +3,7 @@ import { ProductLandingPage } from "../components/site/ProductLandingPage";
 const content = {
   "eyebrow": "Supplied product lines • UAE & GCC",
   "title": "Industrial power diodes, thyristors and rectifier modules",
-  "intro": "ANVA Marine supplies power-semiconductor product lines for generator and alternator maintenance, welding machinery, battery chargers and industrial DC equipment. We help technical buyers identify matching rated components for the UAE and GCC. Quantities and electrical compatibility are confirmed for each order.",
+  "intro": "ANVA Marine supplies power-semiconductor product lines for generator and alternator maintenance, welding machinery, battery chargers and industrial DC equipment. We also supply rectifier products to cathodic protection (CP) manufacturers, and ANVA supplies ICCP systems to ships. We help technical buyers identify matching rated components for the UAE and GCC. Quantities and electrical compatibility are confirmed for each order.",
   "cardsHeading": "Our product range",
   "cards": [
     {
@@ -13,6 +13,10 @@ const content = {
     {
       "title": "SCR / thyristors",
       "text": "Phase-control, press-pack and inverter-grade thyristors for DC drives, chargers and control systems."
+    },
+    {
+      "title": "Cathodic protection rectifiers",
+      "text": "Rectifier products supplied to cathodic protection (CP) manufacturers for impressed-current systems. ANVA also supplies ICCP systems to ships."
     },
     {
       "title": "Rectifier and power modules",
