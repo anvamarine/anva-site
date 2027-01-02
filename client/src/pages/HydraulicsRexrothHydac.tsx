@@ -51,8 +51,8 @@ function HydraulicsRexrothHydac() {
             Rexroth Pump, Motor & Valve Spares, and HYDAC Filters
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
-            Bosch Rexroth pumps, motors and valves, and HYDAC filter elements for ships in Dubai. Send the type code
-            or part number and we will supply it for you.
+            ANVA is an authorised Rexroth distributor in the UAE. We supply Bosch Rexroth pumps, motors and valves,
+            and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will supply it for you.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a className={primaryButtonClass} href="/contact">Send Hydraulic Spares Enquiry</a>

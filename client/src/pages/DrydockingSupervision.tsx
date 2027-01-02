@@ -47,8 +47,8 @@ function DrydockingSupervision() {
             Drydocking Supervision & Owner&apos;s Technical Representation
           </h1>
           <p className="mt-4 max-w-4xl text-base leading-7 text-gray-300 sm:text-lg sm:leading-8">
-            Technical supervision for vessels going into drydock in Dubai, from pre-dock planning through to
-            return to service.
+            Drydock supervision and owner&apos;s representative support for vessels going into drydock in Dubai, from
+            pre-dock planning through to return to service.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a className={primaryButtonClass} href="/contact">Plan drydock support</a>

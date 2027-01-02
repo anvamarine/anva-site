@@ -90,6 +90,17 @@ const coreServices = [
       "Technical-commercial follow-up on lead time and delivery",
     ],
   },
+  {
+    id: "liner-diameter-measurement",
+    title: "Liner Diameter Measurement (LDM) Equipment",
+    href: "/contact",
+    cta: "Request LDM equipment details",
+    points: [
+      "ANVA supplies LDM equipment for marine engines",
+      "Supplied in collaboration with Maridis, Germany",
+      "Enquiries on equipment supply and specification",
+    ],
+  },
 ];
 
 const workflow = [
