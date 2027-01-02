@@ -66,15 +66,15 @@ assert.ok(!existsSync(join(outDir, "marine-capabilities", "index.html")), "Stub 
 assert.ok(!sitemap.includes("marine-capabilities"), "Redirected marine capabilities page must not be in the sitemap");
 const productPages = [
   ["bildal-airfield-lighting", "BILDAL Airfield Lighting Isolation Transformers UAE"],
-  ["power-rectifiers-semiconductors", "Power Diodes, SCR Thyristors & Rectifier Modules UAE"],
+  ["power-rectifiers-semiconductors", "Power Diodes, SCR Thyristors &amp; Rectifier Modules UAE"],
   ["welding-cables", "Welding Cable 35"],
 ];
 for (const [slug, titleStart] of productPages) {
   const html = await readFile(join(outDir, "products", slug, "index.html"), "utf8");
   assert.ok(html.includes("<title>" + titleStart), "Wrong product page title for " + slug);
-  assert.ok(html.includes('<link rel="canonical" href="' + site + "/products/" + slug + '/"'), "Missing canonical for " + slug);
+  assert.ok(html.includes('<link rel="canonical" href="' + site + "/products/" + slug + '"'), "Missing canonical for " + slug);
   assert.ok(html.includes('href="/contact?product=' + slug), "No contextual RFQ CTA for " + slug);
-  assert.ok(sitemap.includes(site + "/products/" + slug + "/"), "Product not in sitemap: " + slug);
+  assert.ok(sitemap.includes(site + "/products/" + slug), "Product not in sitemap: " + slug);
 }
 const rectifierPage = await readFile(join(outDir, "products", "power-rectifiers-semiconductors", "index.html"), "utf8");
 assert.doesNotMatch(rectifierPage, /insel|\\bIRI\\b|rectifierindia/i, "Prohibited supplier name disclosed on rectifier landing page");
@@ -90,9 +90,9 @@ const sitemapHtml = await readFile(join(outDir, "sitemap", "index.html"), "utf8"
 assert.match(sitemapHtml, /<h1>ANVA Marine sitemap<\/h1>/, "Missing visitor-facing sitemap");
 assert.ok(sitemap.includes(site + "/sitemap/"), "Human-readable sitemap must be indexed");
 const productRoutes = [
-  "/products/bildal-airfield-lighting/",
-  "/products/power-rectifiers-semiconductors/",
-  "/products/welding-cables/",
+  "/products/bildal-airfield-lighting",
+  "/products/power-rectifiers-semiconductors",
+  "/products/welding-cables",
   "/spares/engine-room-machinery",
   "/spares/hard-to-source-oem",
   "/green-shipping-solutions",

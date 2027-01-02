@@ -55,36 +55,36 @@ try {
   const productMenu = page.locator("#desktop-products-brands-submenu");
   await productMenu.waitFor({ state: "visible" });
   for (const href of [
-    "/products/bildal-airfield-lighting/",
-    "/products/power-rectifiers-semiconductors/",
-    "/products/welding-cables/",
+    "/products/bildal-airfield-lighting",
+    "/products/power-rectifiers-semiconductors",
+    "/products/welding-cables",
     "/spares/engine-room-machinery",
     "/spares/hard-to-source-oem",
     "/sitemap/",
   ]) {
     assert.equal(await productMenu.locator(`a[href="${href}"]`).count(), 1, `Missing desktop menu link ${href}`);
   }
-  await productMenu.locator('a[href="/products/bildal-airfield-lighting/"]').click();
-  await page.waitForURL("**/products/bildal-airfield-lighting/");
-  const productPage = await page.goto(origin + "/products/bildal-airfield-lighting/", { waitUntil: "domcontentloaded" });
+  await productMenu.locator('a[href="/products/bildal-airfield-lighting"]').click();
+  await page.waitForURL("**/products/bildal-airfield-lighting");
+  const productPage = await page.goto(origin + "/products/bildal-airfield-lighting", { waitUntil: "domcontentloaded" });
   assert.equal(productPage?.status(), 200, "Product link must load the actual BILDAL HTML page");
   assert.ok((await page.locator("h1").textContent())?.includes("BILDAL"), "Product menu did not open BILDAL page");
   const sitemapPage = await page.goto(origin + "/sitemap/", { waitUntil: "domcontentloaded" });
   assert.equal(sitemapPage?.status(), 200, "Readable sitemap should return HTTP 200");
   assert.ok((await page.locator("h1").textContent())?.includes("sitemap"), "Human sitemap unavailable");
   for (const href of [
-    "/products/bildal-airfield-lighting/",
-    "/products/power-rectifiers-semiconductors/",
-    "/products/welding-cables/",
+    "/products/bildal-airfield-lighting",
+    "/products/power-rectifiers-semiconductors",
+    "/products/welding-cables",
   ]) {
     assert.equal(await page.locator(`main a[href="${href}"]`).count(), 1, `Sitemap omits product ${href}`);
   }
   // A buyer must be able to go Products -> any product -> Products,
   // without landing on the homepage or a generic catch-all route.
   const journeys = [
-    ["/products/bildal-airfield-lighting/", /BILDAL/i],
-    ["/products/power-rectifiers-semiconductors/", /thyristors|rectifier/i],
-    ["/products/welding-cables/", /welding cables/i],
+    ["/products/bildal-airfield-lighting", /BILDAL/i],
+    ["/products/power-rectifiers-semiconductors", /thyristors|rectifier/i],
+    ["/products/welding-cables", /welding cables/i],
   ];
   for (const [target, heading] of journeys) {
     await page.goto(origin + "/products-brands", { waitUntil: "domcontentloaded" });
@@ -182,9 +182,9 @@ try {
   assert.ok(await page.locator("#mobile-primary-menu").isVisible(), "Mobile menu failed to open");
   await page.locator('#mobile-primary-menu button[aria-controls="mobile-products-brands-submenu"]').click();
   for (const href of [
-    "/products/bildal-airfield-lighting/",
-    "/products/power-rectifiers-semiconductors/",
-    "/products/welding-cables/",
+    "/products/bildal-airfield-lighting",
+    "/products/power-rectifiers-semiconductors",
+    "/products/welding-cables",
     "/sitemap/",
   ]) {
     assert.equal(await page.locator(`#mobile-products-brands-submenu a[href="${href}"]`).count(), 1, `Mobile menu missing ${href}`);

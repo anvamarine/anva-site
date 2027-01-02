@@ -3,12 +3,15 @@ import { Redirect, Route, Switch } from "wouter";
 import Layout from "./components/site/Layout";
 import About from "./pages/About";
 import Brands from "./pages/Brands";
+import PowerRectifiersSemiconductors from "./pages/PowerRectifiersSemiconductors";
+import WeldingCables from "./pages/WeldingCables";
 import Contact from "./pages/Contact";
 import GreenShippingSolutions from "./pages/GreenShippingSolutions";
 import HardToSourceMarineOemSpares from "./pages/HardToSourceMarineOemSpares";
 import Home from "./pages/Home";
 import DrydockingSupervision from "./pages/DrydockingSupervision";
 import FIVAValves from "./pages/FIVAValves";
+import BildalAirfieldLighting from "./pages/BildalAirfieldLighting";
 import HydraulicPowerPacks from "./pages/HydraulicPowerPacks";
 import HydraulicTestRigs from "./pages/HydraulicTestRigs";
 import HydraulicsRexrothHydac from "./pages/HydraulicsRexrothHydac";
@@ -71,6 +74,21 @@ function App() {
       <Route path="/spares/hydraulics-rexroth-hydac">
         <Layout>
           <HydraulicsRexrothHydac />
+        </Layout>
+      </Route>
+      <Route path="/products/bildal-airfield-lighting">
+        <Layout>
+          <BildalAirfieldLighting />
+        </Layout>
+      </Route>
+      <Route path="/products/power-rectifiers-semiconductors">
+        <Layout>
+          <PowerRectifiersSemiconductors />
+        </Layout>
+      </Route>
+      <Route path="/products/welding-cables">
+        <Layout>
+          <WeldingCables />
         </Layout>
       </Route>
       <Route path="/spares/hydraulic-power-packs">

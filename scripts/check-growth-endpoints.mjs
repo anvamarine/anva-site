@@ -29,7 +29,7 @@ const wrongOrigin=await fetch(host+"/anva-website-rfq",{
 assert.equal(wrongOrigin.status,403,"RFQ must reject unapproved origins");
 const page=await fetch(host+"/public-site-analytics",{
  method:"POST",headers:{"Origin":"https://www.anva-group.com","Content-Type":"application/json","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/158.0 Safari/537.36"},
- body:JSON.stringify({path:"/products/bildal-airfield-lighting/",referrer_host:"google.com",utm_source:"github-qa",utm_medium:"test"})
+ body:JSON.stringify({path:"/products/bildal-airfield-lighting",referrer_host:"google.com",utm_source:"github-qa",utm_medium:"test"})
 });
 assert.equal(page.status,200,"Traffic endpoint must accept privacy-minimized event");
 assert.equal((await page.json()).ok,true);

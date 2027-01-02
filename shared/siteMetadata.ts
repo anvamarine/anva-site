@@ -36,6 +36,18 @@ export const routeMetadata: Record<string, { title: string; description: string 
     title: "Rexroth Pump, Motor & Valve Spares | ANVA Marine",
     description: "Bosch Rexroth pumps, motors and valves and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will supply it.",
   },
+  "products/bildal-airfield-lighting": {
+    title: "BILDAL Airfield Lighting Isolation Transformers UAE | ANVA Marine",
+    description: "BILDAL 6.6A airfield lighting isolation transformers, FAA L-830 and L-831 types, connectors and cable leads from ANVA Marine in Dubai.",
+  },
+  "products/power-rectifiers-semiconductors": {
+    title: "Power Diodes, SCR Thyristors & Rectifier Modules UAE | ANVA Marine",
+    description: "Supplied industrial power diode, thyristor, bridge rectifier and power module product lines for UAE generators, welding and DC-drive maintenance.",
+  },
+  "products/welding-cables": {
+    title: "Welding Cable 35–95 mm² in Dubai & UAE | ANVA Marine",
+    description: "ANVA Marine welding cable supply for Dubai shipyards, marine repairs and fabrication. Enquire for 35, 50, 70 and 95 mm² flexible welding cables.",
+  },
   "spares/hydraulic-power-packs": {
     title: "Hydraulic Power Packs for Tunnelling and Drilling | ANVA Marine",
     description: "Hydraulic power packs supplied by ANVA Marine in Dubai for tunnelling, geotechnical drilling, cylinder testing, bailer and damper applications.",

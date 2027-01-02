@@ -10,6 +10,7 @@ import { Container, primaryButtonClass } from "./SitePrimitives";
 type SimpleNavItem = {
   href: string;
   label: string;
+  heading?: boolean;
 };
 
 type NavGroup = {
@@ -43,9 +44,7 @@ const navGroups: NavGroup[] = [
     label: "Products / Brands",
     items: [
       { href: "/products-brands", label: "All products and brands" },
-      { href: "/products/bildal-airfield-lighting/", label: "BILDAL Airfield Transformers & Connectors" },
-      { href: "/products/power-rectifiers-semiconductors/", label: "Power Rectifiers, Diodes & Thyristors" },
-      { href: "/products/welding-cables/", label: "Marine & Industrial Welding Cables" },
+      { href: "", label: "Marine & ship supply", heading: true },
       { href: "/spares/engine-room-machinery", label: "Engine Room & Machinery Spares" },
       { href: "/spares/hard-to-source-oem", label: "Hard-to-Source OEM Spares" },
       { href: "/spares/fiva-valves-man-b-w-me", label: "FIVA Valves for MAN B&W ME Engines" },
@@ -62,6 +61,10 @@ const navGroups: NavGroup[] = [
       { href: "/products-brands#doors-hatches", label: "Marine Doors, Hatches & Windows" },
       { href: "/green-shipping-solutions", label: "Green Shipping Solutions" },
       { href: "/sitemap/", label: "Complete Website Sitemap" },
+      { href: "", label: "Airfield, electrical & industrial", heading: true },
+      { href: "/products/bildal-airfield-lighting", label: "BILDAL Airfield Transformers & Connectors" },
+      { href: "/products/power-rectifiers-semiconductors", label: "Power Rectifiers, Diodes & Thyristors" },
+      { href: "/products/welding-cables", label: "Marine & Industrial Welding Cables" },
     ],
   },
 ];
@@ -69,6 +72,7 @@ const navGroups: NavGroup[] = [
 const toBasePath = (href: string) => href.split("#")[0];
 
 const isActiveRoute = (location: string, href: string) => {
+  if (!href) return false;
   const baseHref = toBasePath(href);
   if (baseHref === "/") return location === "/";
   return location === baseHref || location.startsWith(`${baseHref}/`);
@@ -223,6 +227,13 @@ const Header = () => {
                       onMouseLeave={queueCloseDesktopMenu}
                     >
                       {group.items.map((item) => {
+                        if (item.heading) {
+                          return (
+                            <p key={`heading-${item.label}`} className="px-3 pb-1 pt-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500">
+                              {item.label}
+                            </p>
+                          );
+                        }
                         const activeItem = isActiveRoute(location, item.href);
                         return (
                           <a
@@ -331,6 +342,13 @@ const Header = () => {
                       className={cn("overflow-hidden px-2 pb-2", expanded ? "block" : "hidden")}
                     >
                       {group.items.map((item) => {
+                        if (item.heading) {
+                          return (
+                            <li key={`heading-${item.label}`} className="px-3 pb-1 pt-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500">
+                              {item.label}
+                            </li>
+                          );
+                        }
                         const active = isActiveRoute(location, item.href);
                         return (
                           <li key={`${item.href}-sub-mobile`}>

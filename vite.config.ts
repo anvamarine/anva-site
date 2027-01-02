@@ -70,6 +70,9 @@ const staticRoutes = [
   "spares/fiva-valves-man-b-w-me",
   "spares/hydraulic-power-packs",
   "spares/hydraulic-test-rigs",
+  "products/bildal-airfield-lighting",
+  "products/power-rectifiers-semiconductors",
+  "products/welding-cables",
 ];
 
 // Puts each page's real content into its HTML file at build time, so search
