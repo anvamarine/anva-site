@@ -217,7 +217,7 @@ const Header = () => {
 
                     <div
                       className={cn(
-                        "absolute left-0 top-full mt-1 max-h-[calc(100vh-7rem)] w-[min(24rem,calc(100vw-2rem))] overflow-y-auto overscroll-contain rounded-lg border border-slate-200 bg-white p-1 shadow-[0_14px_24px_rgba(8,18,32,0.12)] transition",
+                        "absolute left-0 top-full mt-1 max-h-[calc(100vh-7rem)] w-[min(24rem,calc(100vw-2rem))] overflow-y-auto overscroll-contain [scrollbar-width:thin] [scrollbar-color:#475569_#e2e8f0] rounded-lg border border-slate-200 bg-white p-1 shadow-[0_14px_24px_rgba(8,18,32,0.12)] transition",
                         expanded ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-1 opacity-0",
                       )}
                       id={`desktop-${group.key}-submenu`}
