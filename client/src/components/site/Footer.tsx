@@ -45,7 +45,7 @@ const Footer = () => (
           <li>F1B-W228, Dubai Maritime City, Dubai, UAE</li>
           <li>
             Telephone: <a className="transition-colors hover:text-white" href="tel:+97145535699">+971 4 553 5699</a>
-            <br />WhatsApp: <a className="transition-colors hover:text-white" href="https://wa.me/971523567890" target="_blank" rel="noopener noreferrer">+971 52 356 7890</a>
+            <br />WhatsApp: <a className="transition-colors hover:text-white" href="https://wa.me/971523567890?text=Hello%20ANVA%20Marine%2C%20I%20am%20contacting%20you%20from%20the%20ANVA%20website." target="_blank" rel="noopener noreferrer">+971 52 356 7890</a>
           </li>
           <li>
             <a className="transition-colors hover:text-white" href="mailto:info@anva-group.com">info@anva-group.com</a>
