@@ -9,6 +9,8 @@ import HardToSourceMarineOemSpares from "./pages/HardToSourceMarineOemSpares";
 import Home from "./pages/Home";
 import DrydockingSupervision from "./pages/DrydockingSupervision";
 import FIVAValves from "./pages/FIVAValves";
+import HydraulicPowerPacks from "./pages/HydraulicPowerPacks";
+import HydraulicTestRigs from "./pages/HydraulicTestRigs";
 import HydraulicsRexrothHydac from "./pages/HydraulicsRexrothHydac";
 import MarineEngineRoomMachinerySpares from "./pages/MarineEngineRoomMachinerySpares";
 import RidingSquads from "./pages/RidingSquads";
@@ -69,6 +71,16 @@ function App() {
       <Route path="/spares/hydraulics-rexroth-hydac">
         <Layout>
           <HydraulicsRexrothHydac />
+        </Layout>
+      </Route>
+      <Route path="/spares/hydraulic-power-packs">
+        <Layout>
+          <HydraulicPowerPacks />
+        </Layout>
+      </Route>
+      <Route path="/spares/hydraulic-test-rigs">
+        <Layout>
+          <HydraulicTestRigs />
         </Layout>
       </Route>
       <Route path="/contact">

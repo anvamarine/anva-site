@@ -138,6 +138,18 @@ services:
       - type: rewrite
         source: /spares/fiva-valves-man-b-w-me/
         destination: /spares/fiva-valves-man-b-w-me/index.html
+      - type: rewrite
+        source: /spares/hydraulic-power-packs
+        destination: /spares/hydraulic-power-packs/index.html
+      - type: rewrite
+        source: /spares/hydraulic-power-packs/
+        destination: /spares/hydraulic-power-packs/index.html
+      - type: rewrite
+        source: /spares/hydraulic-test-rigs
+        destination: /spares/hydraulic-test-rigs/index.html
+      - type: rewrite
+        source: /spares/hydraulic-test-rigs/
+        destination: /spares/hydraulic-test-rigs/index.html
       # Marine capabilities page now points to the services page.
       - type: redirect
         source: /marine-capabilities

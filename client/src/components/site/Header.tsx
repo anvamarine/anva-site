@@ -52,6 +52,8 @@ const navGroups: NavGroup[] = [
       { href: "/products-brands#engine-diagnostics", label: "MARIDIS Engine Diagnostics" },
       { href: "/products-brands#cargo-gauging", label: "Loadmaster / Levelmaster Gauging" },
       { href: "/products-brands#hydraulics", label: "Bosch Rexroth / HYDAC Hydraulics" },
+      { href: "/spares/hydraulic-power-packs", label: "Hydraulic Power Packs" },
+      { href: "/spares/hydraulic-test-rigs", label: "Hydraulic Test Rigs" },
       { href: "/products-brands#corrosion-protection", label: "ICCP / MGPS / Anodes" },
       { href: "/products-brands#marine-signaling", label: "Kockums Sonics & Signaling" },
       { href: "/products-brands#propulsion-components", label: "Propellers, Rudders & Ejectors" },

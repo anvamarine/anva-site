@@ -68,6 +68,8 @@ const staticRoutes = [
   "services/drydocking-supervision",
   "spares/hydraulics-rexroth-hydac",
   "spares/fiva-valves-man-b-w-me",
+  "spares/hydraulic-power-packs",
+  "spares/hydraulic-test-rigs",
 ];
 
 // Puts each page's real content into its HTML file at build time, so search

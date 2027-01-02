@@ -6,6 +6,8 @@ const categoryGateway = [
   { title: "BILDAL AGL Transformers & Connectors", href: "/products/bildal-airfield-lighting/", text: "Supplied airfield series isolation transformer lines, L-823 connector kits and leads for UAE aviation projects." },
   { title: "Industrial Rectifier Components", href: "/products/power-rectifiers-semiconductors/", text: "Power diodes, SCR thyristors, bridge rectifiers, generator and welding modules with technical part references." },
   { title: "Marine & Industrial Welding Cables", href: "/products/welding-cables/", text: "Flexible welding cables in 35–95 mm² enquiry sizes for shipyards, workshops and construction." },
+  { title: "Hydraulic Power Packs", href: "/spares/hydraulic-power-packs", text: "Hydraulic power packs from workshop units to large drilling and tunnelling systems, with key figures listed." },
+  { title: "Hydraulic Test Rigs", href: "/spares/hydraulic-test-rigs", text: "Static, pump, cylinder, valve and relief valve test rigs, with electrical power, flow and pressure listed." },
   {
     title: "Engine Room & Machinery Spares",
     href: "/spares/engine-room-machinery",

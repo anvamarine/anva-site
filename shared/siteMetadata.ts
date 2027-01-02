@@ -36,6 +36,14 @@ export const routeMetadata: Record<string, { title: string; description: string 
     title: "Rexroth Pump, Motor & Valve Spares | ANVA Marine",
     description: "Bosch Rexroth pumps, motors and valves and HYDAC filter elements for ships in Dubai. Send the type code or part number and we will supply it.",
   },
+  "spares/hydraulic-power-packs": {
+    title: "Hydraulic Power Packs for Tunnelling and Drilling | ANVA Marine",
+    description: "Hydraulic power packs supplied by ANVA Marine in Dubai for tunnelling, geotechnical drilling, cylinder testing, bailer and damper applications.",
+  },
+  "spares/hydraulic-test-rigs": {
+    title: "Hydraulic Test Rigs for Cylinders, Valves and Pumps | ANVA Marine",
+    description: "Static, pump, cylinder, valve and relief valve hydraulic test rigs supplied by ANVA Marine in Dubai for the UAE and GCC.",
+  },
   "spares/fiva-valves-man-b-w-me": {
     title: "FIVA Valves for MAN B&W ME Engines | ANVA Marine",
     description: "FIVA valve supply for MAN B&W ME, ME-C and ME-B main engines. Send your engine type, cylinder number and part number and we will supply the valve.",

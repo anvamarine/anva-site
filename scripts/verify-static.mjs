@@ -18,6 +18,8 @@ const pages = [
   ["spares/hard-to-source-oem", "Hard-to-Source Marine OEM Spares | ANVA Marine"],
   ["spares/hydraulics-rexroth-hydac", "Rexroth Pump, Motor & Valve Spares | ANVA Marine"],
   ["spares/fiva-valves-man-b-w-me", "FIVA Valves for MAN B&W ME Engines | ANVA Marine"],
+  ["spares/hydraulic-power-packs", "Hydraulic Power Packs for Tunnelling and Drilling | ANVA Marine"],
+  ["spares/hydraulic-test-rigs", "Hydraulic Test Rigs for Cylinders, Valves and Pumps | ANVA Marine"],
 ];
 const aliases = {
   products: "products-brands",
