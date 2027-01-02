@@ -54,7 +54,7 @@ const supportedFamilies = [
   {
     id: "marine-signaling",
     heading: "Marine Signaling & Acoustic Equipment",
-    items: ["Kockums Sonics equipment and replacement components", "Shipboard signaling and acoustic system enquiries"],
+    items: ["Kockum Sonics equipment and replacement components", "Shipboard signaling and acoustic system enquiries"],
   },
   {
     id: "propulsion-components",

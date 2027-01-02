@@ -54,7 +54,7 @@ const navGroups: NavGroup[] = [
       { href: "/spares/hydraulic-power-packs", label: "Hydraulic Power Packs" },
       { href: "/spares/hydraulic-test-rigs", label: "Hydraulic Test Rigs" },
       { href: "/products-brands#corrosion-protection", label: "ICCP / MGPS / Anodes" },
-      { href: "/products-brands#marine-signaling", label: "Kockums Sonics & Signaling" },
+      { href: "/products-brands#marine-signaling", label: "Kockum Sonics & Signaling" },
       { href: "/products-brands#propulsion-components", label: "Propellers, Rudders & Ejectors" },
       { href: "/products-brands#tank-cleaning", label: "Tank Cleaning / Washing Systems" },
       { href: "/products-brands#water-treatment", label: "OWS / Sewage Treatment Equipment" },
