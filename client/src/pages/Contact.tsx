@@ -82,6 +82,7 @@ export default function Contact() {
               <p className="font-semibold text-marine-900">Advanced Nautical Ventures FZE</p>
               <p className="mt-2">F1B-W228, Dubai Maritime City, Dubai, UAE</p>
               <p className="mt-1">Tel: +971 4 553 5699</p>
+              <p className="mt-1">WhatsApp: <a className="underline" href="https://wa.me/971523567890" target="_blank" rel="noopener noreferrer">+971 52 356 7890</a></p>
               <p className="mt-1">Email: <a className="underline" href="mailto:info@anva-group.com">info@anva-group.com</a></p>
             </div>
           </SurfaceCard>
